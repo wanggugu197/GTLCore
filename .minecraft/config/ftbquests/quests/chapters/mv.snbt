@@ -750,9 +750,9 @@
 				""
 				"{gtlcore.quest.gtl.quest.4af1d57be5c49b3e.description.0004}"
 				""
-				"{gtlcore.quest.gtl.quest.4af1d57be5c49b3e.description.0006}"
+				"{gtlcore.quest.gtl.quest.4af1d57be5c49b3e.description.0011}"
 				""
-				"{gtlcore.quest.gtl.quest.4af1d57be5c49b3e.description.0008}"
+				"{gtlcore.quest.gtl.quest.4af1d57be5c49b3e.description.0009}"
 			]
 			icon_scale: 1.5d
 			id: "4AF1D57BE5C49B3E"
@@ -995,18 +995,11 @@
 				"{gtlcore.quest.gtl.quest.527e9200ecb4a732.description.0004}"
 			]
 			id: "527E9200ECB4A732"
-			rewards: [
-				{
-					id: "291DAFC296389DE5"
-					item: "gtceu:silver_credit"
-					type: "item"
-				}
-				{
-					id: "6B0A7CD24A3CB8AE"
-					item: "gtlcore:debug_pattern_test"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "291DAFC296389DE5"
+				item: "gtceu:silver_credit"
+				type: "item"
+			}]
 			subtitle: "{gtlcore.quest.gtl.quest.527e9200ecb4a732.subtitle}"
 			tasks: [
 				{

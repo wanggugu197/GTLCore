@@ -428,7 +428,7 @@
 				item: "gtceu:assembly_line"
 				type: "item"
 			}]
-			x: 18.0d
+			x: 16.0d
 			y: 4.0d
 		}
 		{
@@ -539,7 +539,7 @@
 				item: "gtceu:data_access_hatch"
 				type: "item"
 			}]
-			x: 16.0d
+			x: 14.0d
 			y: 4.0d
 		}
 		{
@@ -706,8 +706,6 @@
 				"{gtlcore.quest.gtl.quest.365298db6520227a.description.0004}"
 				""
 				"{gtlcore.quest.gtl.quest.365298db6520227a.description.0006}"
-				""
-				"{gtlcore.quest.gtl.quest.365298db6520227a.description.0008}"
 			]
 			icon_scale: 1.3d
 			id: "365298DB6520227A"
@@ -823,8 +821,8 @@
 				item: "gtceu:assembly_line_casing"
 				type: "item"
 			}]
-			x: 16.0d
-			y: 6.0d
+			x: 18.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["27BA6EBA81622516"]
@@ -970,6 +968,7 @@
 			]
 			icon_scale: 2.0d
 			id: "585580AFDFACDDB8"
+			optional: true
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "1483320B022E7C22"
@@ -984,7 +983,7 @@
 				type: "item"
 			}]
 			title: "{gtlcore.quest.gtl.quest.585580afdfacddb8.title}"
-			x: 18.0d
+			x: 16.0d
 			y: 6.0d
 		}
 		{
@@ -1048,6 +1047,40 @@
 			}]
 			x: 2.0d
 			y: 8.0d
+		}
+		{
+			dependencies: [
+				"7F8C2ECC7CE2BF20"
+				"4E1A28AFF661CED0"
+				"15580C25FF239402"
+			]
+			description: [
+				"{gtlcore.quest.gtl.quest.0fba9e72f1b270e2.description.0000}"
+				""
+				"{gtlcore.quest.gtl.quest.0fba9e72f1b270e2.description.0001}"
+			]
+			id: "0FBA9E72F1B270E2"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7AA706EF876B8B37"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			subtitle: "{gtlcore.quest.gtl.quest.0fba9e72f1b270e2.subtitle}"
+			tasks: [{
+				id: "0D9C66F1C6F9BF44"
+				item: {
+					Count: 1
+					id: "gtlcore:matter_manipulator"
+					tag: { }
+				}
+				match_nbt: false
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 18.0d
+			y: 6.0d
 		}
 	]
 	subtitle: ["{gtlcore.quest.gtl.chapter.3b3502fbd9f2c4ce.subtitle.0000}"]

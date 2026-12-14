@@ -683,8 +683,8 @@
 				}
 			]
 			title: "{gtlcore.quest.gtl.quest.52a0ee026a3d3a79.title}"
-			x: 2.5d
-			y: -1.0d
+			x: 1.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["52A0EE026A3D3A79"]
@@ -693,13 +693,19 @@
 				""
 				"{gtlcore.quest.gtl.quest.4ab25c15f0b05aa0.description.0002}"
 				""
-				"{gtlcore.quest.gtl.quest.4ab25c15f0b05aa0.description.0004}"
+				"{gtlcore.quest.gtl.quest.4ab25c15f0b05aa0.description.0005}"
+				""
+				"{gtlcore.quest.gtl.quest.4ab25c15f0b05aa0.description.0006}"
+				""
+				"{gtlcore.quest.gtl.quest.4ab25c15f0b05aa0.description.0007}"
+				""
+				"{gtlcore.quest.gtl.quest.4ab25c15f0b05aa0.description.0008}"
 			]
-			icon: "gtceu:terminal"
+			icon: "gtlcore:ultimate_terminal"
 			id: "4AB25C15F0B05AA0"
 			rewards: [{
-				id: "300E1DE7547E2113"
-				item: "gtceu:terminal"
+				id: "42366AF58A7BAB1B"
+				item: "gtlcore:ultimate_terminal"
 				type: "item"
 			}]
 			tasks: [{
@@ -707,7 +713,7 @@
 				title: "{gtlcore.quest.gtl.task.685a67720a9b9f7e.title}"
 				type: "checkmark"
 			}]
-			x: 3.5d
+			x: 5.5d
 			y: 0.5d
 		}
 		{
@@ -727,8 +733,8 @@
 				title: "{gtlcore.quest.gtl.task.26a4ad36bd56873a.title}"
 				type: "checkmark"
 			}]
-			x: 3.5d
-			y: 2.0d
+			x: 7.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["2C6F506ADD78F277"]
@@ -1471,35 +1477,8 @@
 				type: "item"
 			}]
 			title: "{gtlcore.quest.gtl.quest.206f4c123ec2550f.title}"
-			x: 1.5d
+			x: 2.5d
 			y: -1.0d
-		}
-		{
-			dependencies: [
-				"4AB25C15F0B05AA0"
-				"388BD32463FA905D"
-			]
-			description: [
-				"{gtlcore.quest.gtl.quest.1a124e85453923df.description.0000}"
-				""
-				"{gtlcore.quest.gtl.quest.1a124e85453923df.description.0002}"
-				""
-				"{gtlcore.quest.gtl.quest.1a124e85453923df.description.0004}"
-			]
-			id: "1A124E85453923DF"
-			optional: true
-			rewards: [{
-				id: "17FC55AEB50BEEE0"
-				item: "gtceu:cupronickel_credit"
-				type: "item"
-			}]
-			tasks: [{
-				id: "10AA38DEE8B23298"
-				item: "gtmthings:advanced_terminal"
-				type: "item"
-			}]
-			x: 5.5d
-			y: 0.5d
 		}
 		{
 			description: [
@@ -1792,28 +1771,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["4AB25C15F0B05AA0"]
-			description: [
-				"{\"italic\":\"true\",\"underlined\":\"true\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"262671AC71B36736\"},\"translate\":\"gtlcore.quest.gtl.quest.1d93602c5835593f.description.0000.text.0000\"}"
-				"{@pagebreak}"
-			]
-			id: "1D93602C5835593F"
-			optional: true
-			rewards: [{
-				id: "0ECF96D85FE8AB8F"
-				item: "gtceu:cupronickel_credit"
-				type: "item"
-			}]
-			size: 1.0d
-			tasks: [{
-				id: "7AB796D165A6C084"
-				item: "gtlcore:structure_detect"
-				type: "item"
-			}]
-			x: 5.5d
-			y: 2.0d
-		}
-		{
 			description: [
 				"{gtlcore.quest.gtl.quest.27695f7273e7f69d.description.0000}"
 				""
@@ -1902,56 +1859,6 @@
 			y: -4.5d
 		}
 		{
-			dependencies: ["1D93602C5835593F"]
-			description: ["{\"underlined\":\"true\",\"italic\":\"true\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"516564DCEA7FA80B\"},\"translate\":\"gtlcore.quest.gtl.quest.13371f3e8d27310f.description.0000.text.0000\"}"]
-			id: "13371F3E8D27310F"
-			optional: true
-			rewards: [{
-				id: "487A6B2627D887C1"
-				item: "gtceu:cupronickel_credit"
-				type: "item"
-			}]
-			tasks: [{
-				id: "2AFF7EDB2EFF81D6"
-				item: "gtceu:performance_monitor"
-				type: "item"
-			}]
-			x: 7.5d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"1A124E85453923DF"
-				"027197A71E630966"
-			]
-			description: [
-				"{gtlcore.quest.gtl.quest.3f8ddc1b589f52ac.description.0000}"
-				""
-				"{gtlcore.quest.gtl.quest.3f8ddc1b589f52ac.description.0002}"
-				""
-				"{gtlcore.quest.gtl.quest.3f8ddc1b589f52ac.description.0004}"
-				""
-				"{gtlcore.quest.gtl.quest.3f8ddc1b589f52ac.description.0006}"
-			]
-			id: "3F8DDC1B589F52AC"
-			optional: true
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "59FDA77962C18357"
-				table_id: 6225023274141477362L
-				type: "random"
-			}]
-			shape: "pentagon"
-			tasks: [{
-				id: "45EF957CA69802F4"
-				item: "gtlcore:ultimate_terminal"
-				type: "item"
-			}]
-			title: "{gtlcore.quest.gtl.quest.3f8ddc1b589f52ac.title}"
-			x: 7.5d
-			y: 0.5d
-		}
-		{
 			dependencies: ["075D368E91231337"]
 			description: ["{gtlcore.quest.gtl.quest.48a58b3ca3f6b26c.description.0000}"]
 			hide_dependency_lines: true
@@ -2001,8 +1908,8 @@
 				type: "checkmark"
 			}]
 			title: "{gtlcore.quest.gtl.quest.48a58b3ca3f6b26c.title}"
-			x: 1.5d
-			y: 0.5d
+			x: -0.5d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -2557,6 +2464,75 @@
 			}]
 			x: 11.5d
 			y: -2.5d
+		}
+		{
+			dependencies: ["77DF4A561164B530"]
+			id: "73A4335064C05B9A"
+			optional: true
+			rewards: [{
+				id: "4ED4B99D3E4CA1D8"
+				item: "gtceu:doge_coin"
+				type: "item"
+			}]
+			subtitle: "{gtlcore.quest.gtl.quest.73a4335064c05b9a.subtitle}"
+			tasks: [{
+				id: "22C30375D7492EFA"
+				item: "gtlcore:ruler"
+				match_nbt: false
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2C6F506ADD78F277"]
+			icon: "gtlcore:machine_monitor_panel"
+			id: "56C47B1C5B4B7198"
+			optional: true
+			rewards: [{
+				id: "4ADF03C336BFF9CD"
+				item: "gtceu:silver_credit"
+				type: "item"
+			}]
+			subtitle: "{gtlcore.quest.gtl.quest.56c47b1c5b4b7198.subtitle}"
+			tasks: [
+				{
+					id: "37CC078888BD9B0A"
+					item: "gtlcore:machine_monitor_panel"
+					type: "item"
+				}
+				{
+					id: "50F6F83DE0C878E3"
+					item: "gtlcore:machine_monitor_linker"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52A0EE026A3D3A79"]
+			description: ["{gtlcore.quest.gtl.quest.4d091931b877f39d.description.0002}"]
+			icon: "gtlcore:structure_placer"
+			id: "4D091931B877F39D"
+			optional: true
+			subtitle: "{gtlcore.quest.gtl.quest.4d091931b877f39d.subtitle}"
+			tasks: [
+				{
+					id: "456DDDFC01002144"
+					item: "gtlcore:structure_placer"
+					type: "item"
+				}
+				{
+					id: "73FF749E8A18431A"
+					item: "gtlcore:coordinate_positioning_card"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
 		}
 	]
 	subtitle: ["{gtlcore.quest.gtl.chapter.250070563f8f7511.subtitle.0000}"]

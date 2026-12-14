@@ -37,8 +37,8 @@
 				title: "{gtlcore.quest.gtl.task.7b797503ea800d59.title}"
 				type: "checkmark"
 			}]
-			x: -3.0d
-			y: -2.5d
+			x: 1.0d
+			y: -4.5d
 		}
 		{
 			dependency_requirement: "one_completed"
@@ -75,8 +75,8 @@
 				title: "{gtlcore.quest.gtl.task.34d8e6b118290930.title}"
 				type: "checkmark"
 			}]
-			x: -1.0d
-			y: -2.5d
+			x: 5.0d
+			y: -4.5d
 		}
 		{
 			description: [
@@ -104,8 +104,8 @@
 				title: "{gtlcore.quest.gtl.task.6c551bd24a83ab3f.title}"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -2.5d
+			x: 3.0d
+			y: -4.5d
 		}
 		{
 			description: [
@@ -135,7 +135,7 @@
 				title: "{gtlcore.quest.gtl.task.007d09c6ce7cb00b.title}"
 				type: "checkmark"
 			}]
-			x: 3.0d
+			x: 1.0d
 			y: -2.5d
 		}
 		{
@@ -187,7 +187,7 @@
 				title: "{gtlcore.quest.gtl.task.311562ab006a065e.title}"
 				type: "checkmark"
 			}]
-			x: 7.0d
+			x: 3.0d
 			y: -2.5d
 		}
 		{
@@ -210,8 +210,8 @@
 				type: "checkmark"
 			}]
 			title: "{gtlcore.quest.gtl.quest.1d4874ca93b567a3.title}"
-			x: 9.0d
-			y: -2.5d
+			x: 3.0d
+			y: -0.5d
 		}
 	]
 	title: "{gtlcore.quest.gtl.chapter.1f2d08f4fef1cedc.title}"

@@ -2737,13 +2737,14 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
-			y: 9.0d
+			x: -6.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
-				"1801E0D00A1A18BE"
 				"42419FAF75A89201"
+				"480E979B741CB6F9"
+				"27BCD51D4AAFFA5F"
 			]
 			icon: "gtceu:terephthaloyl_chloride_dust"
 			id: "2630DFE15885F893"
@@ -2841,8 +2842,8 @@
 				}
 			]
 			title: "{gtlcore.quest.gtl.quest.480e979b741cb6f9.title}"
-			x: -9.0d
-			y: 9.0d
+			x: -4.5d
+			y: 10.5d
 		}
 		{
 			icon: "gtceu:sulfur_trioxide_bucket"
@@ -2899,28 +2900,8 @@
 				}
 			]
 			title: "{gtlcore.quest.gtl.quest.39b2241a9f0a269d.title}"
-			x: -10.5d
+			x: -4.5d
 			y: 9.0d
-		}
-		{
-			dependencies: ["480E979B741CB6F9"]
-			icon: "gtceu:dimethylterephthalate_bucket"
-			id: "1801E0D00A1A18BE"
-			tasks: [
-				{
-					id: "2518FF03F68F72B3"
-					item: "gtceu:dimethylterephthalate_bucket"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "7EB5A3AB75A901F5"
-					type: "checkmark"
-				}
-			]
-			title: "{gtlcore.quest.gtl.quest.1801e0d00a1a18be.title}"
-			x: -7.5d
-			y: 10.5d
 		}
 		{
 			dependencies: [
@@ -6756,6 +6737,7 @@
 			dependencies: [
 				"60157E15017B7FA2"
 				"4CAEAB744AF0E5EF"
+				"47D5281A6E8EC8B5"
 			]
 			icon: "gtceu:benzenediazonium_tetrafluoroborate_bucket"
 			id: "4A0749CF8299FB4C"
@@ -6850,7 +6832,7 @@
 				}
 			]
 			title: "{gtlcore.quest.gtl.quest.4caeab744af0e5ef.title}"
-			x: 19.5d
+			x: 18.0d
 			y: -6.0d
 		}
 		{
@@ -6870,7 +6852,7 @@
 				}
 			]
 			title: "{gtlcore.quest.gtl.quest.2c0ee344564dce5e.title}"
-			x: 18.0d
+			x: 16.5d
 			y: -6.0d
 		}
 		{
@@ -6889,7 +6871,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.5d
+			x: 15.0d
 			y: -6.0d
 		}
 		{
@@ -7162,6 +7144,118 @@
 			title: "{gtlcore.quest.gtl.quest.5a08033ad8d3ce92.title}"
 			x: -10.5d
 			y: 10.5d
+		}
+		{
+			dependencies: [
+				"3368ECC0AF9AA5F3"
+				"24A3BE95E8422E87"
+				"713672C7FBC42CCF"
+			]
+			hide_dependent_lines: true
+			icon: "gtceu:pyridine_bucket"
+			id: "27BCD51D4AAFFA5F"
+			subtitle: "{gtlcore.quest.gtl.quest.27bcd51d4aaffa5f.subtitle}"
+			tasks: [
+				{
+					id: "0CE096079752950C"
+					item: "gtceu:pyridine_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "49AEC1388A064543"
+					type: "checkmark"
+				}
+			]
+			title: "{gtlcore.quest.gtl.quest.27bcd51d4aaffa5f.title}"
+			x: -12.0d
+			y: 10.5d
+		}
+		{
+			icon: "gtceu:ammonia_bucket"
+			id: "713672C7FBC42CCF"
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "05A66198684CBD26"
+					item: "gtceu:ammonia_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "781949D57129E4D2"
+					type: "checkmark"
+				}
+			]
+			title: "{gtlcore.quest.gtl.quest.713672c7fbc42ccf.title}"
+			x: -12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2D40B0A43873C347"]
+			icon: "gtceu:aniline_bucket"
+			id: "47D5281A6E8EC8B5"
+			tasks: [
+				{
+					id: "029AE4A53FE45983"
+					item: "gtceu:aniline_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7CA17DD5F6F0691E"
+					type: "checkmark"
+				}
+			]
+			title: "{gtlcore.quest.gtl.quest.47d5281a6e8ec8b5.title}"
+			x: 19.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["07729CB9F649844C"]
+			icon: "gtceu:nitrobenzene_bucket"
+			id: "2D40B0A43873C347"
+			tasks: [
+				{
+					id: "7C2DB59197DC66B8"
+					item: "gtceu:nitrobenzene_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3C89DB7E3E883E80"
+					item: "gtceu:zinc_dust"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2666A59271ADB40C"
+					type: "checkmark"
+				}
+			]
+			title: "{gtlcore.quest.gtl.quest.2d40b0a43873c347.title}"
+			x: 19.5d
+			y: -4.5d
+		}
+		{
+			icon: "gtceu:nitration_mixture_bucket"
+			id: "07729CB9F649844C"
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "65FBCB9116FB281F"
+					item: "gtceu:nitration_mixture_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2518E873BA4D94BF"
+					type: "checkmark"
+				}
+			]
+			title: "{gtlcore.quest.gtl.quest.07729cb9f649844c.title}"
+			x: 18.0d
+			y: -4.5d
 		}
 	]
 	title: "{gtlcore.quest.gtl.chapter.7e81caa9c19b48f9.title}"

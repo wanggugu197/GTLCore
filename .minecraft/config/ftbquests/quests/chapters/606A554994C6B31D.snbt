@@ -757,7 +757,7 @@
 				}
 			]
 			title: "{gtlcore.quest.gtl.quest.5c28b39c5a5b7999.title}"
-			x: -0.5d
+			x: 0.5d
 			y: -5.0d
 		}
 		{
@@ -942,7 +942,7 @@
 				type: "item"
 			}]
 			title: "{gtlcore.quest.gtl.quest.73580f0c930cf62d.title}"
-			x: -2.0d
+			x: -1.0d
 			y: -5.0d
 		}
 		{
@@ -1008,7 +1008,7 @@
 				type: "item"
 			}]
 			title: "{gtlcore.quest.gtl.quest.0afaba150764064d.title}"
-			x: -6.0d
+			x: -4.5d
 			y: -5.5d
 		}
 		{
@@ -1031,8 +1031,8 @@
 				type: "item"
 			}]
 			title: "{gtlcore.quest.gtl.quest.7ee5da5164bd22a3.title}"
-			x: -4.5d
-			y: -5.5d
+			x: 4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -1107,7 +1107,7 @@
 				type: "item"
 			}]
 			title: "{gtlcore.quest.gtl.quest.5054fd991d1d0b95.title}"
-			x: -6.5d
+			x: -4.0d
 			y: -5.0d
 		}
 		{
@@ -1590,6 +1590,68 @@
 			}]
 			title: "{gtlcore.quest.gtl.quest.4850ec4b20555b06.title}"
 			x: 3.0d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			description: ["{gtlcore.quest.gtl.quest.2652664e1aaf0c54.description.0001}"]
+			icon: {
+				Count: 1
+				id: "gtlcore:infinite_spray_can"
+				tag: {
+					CustomModelData: 16
+					SprayMode: 16
+					UsesLeft: 512
+				}
+			}
+			id: "2652664E1AAF0C54"
+			optional: true
+			rewards: [{
+				id: "6C1E942A4441F05C"
+				item: {
+					Count: 1
+					id: "gtlcore:infinite_spray_can"
+					tag: {
+						CustomModelData: 16
+						SprayMode: 16
+						UsesLeft: 512
+					}
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "{gtlcore.quest.gtl.quest.2652664e1aaf0c54.subtitle}"
+			tasks: [{
+				consume_items: true
+				id: "432F4F93BA1E0266"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			title: "{gtlcore.quest.gtl.quest.2652664e1aaf0c54.title}"
+			x: -6.0d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["4D091931B877F39D"]
+			icon: "gtlcore:structure_component_frame_basic"
+			id: "097447A3AF42B973"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A49FF5637E94A9B"
+				table_id: 2281870704265719626L
+				type: "choice"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "079612DD11A549EA"
+				item: "gtceu:silver_credit"
+				type: "item"
+			}]
+			title: "{gtlcore.quest.gtl.quest.097447a3af42b973.title}"
+			x: 4.5d
 			y: -5.5d
 		}
 	]

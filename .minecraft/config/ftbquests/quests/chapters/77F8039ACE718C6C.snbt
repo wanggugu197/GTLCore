@@ -1093,7 +1093,11 @@
 			description: [
 				"{gtlcore.quest.gtl.quest.2b9d62fb6bf39201.description.0000}"
 				""
-				"{gtlcore.quest.gtl.quest.2b9d62fb6bf39201.description.0002}"
+				"{gtlcore.quest.gtl.quest.2b9d62fb6bf39201.description.0005}"
+				""
+				"{gtlcore.quest.gtl.quest.2b9d62fb6bf39201.description.0003}"
+				""
+				"{gtlcore.quest.gtl.quest.2b9d62fb6bf39201.description.0004}"
 			]
 			icon: "gtceu:steam_bucket"
 			id: "2B9D62FB6BF39201"

@@ -1313,10 +1313,6 @@
 				""
 				"{gtlcore.quest.gtl.quest.1a00c09ecee31233.description.0002}"
 				""
-				"{gtlcore.quest.gtl.quest.1a00c09ecee31233.description.0004}"
-				""
-				"{gtlcore.quest.gtl.quest.1a00c09ecee31233.description.0006}"
-				""
 				"{gtlcore.quest.gtl.quest.1a00c09ecee31233.description.0008}"
 			]
 			icon_scale: 1.5d
@@ -1334,11 +1330,6 @@
 				{
 					id: "5133618EF9AA4326"
 					item: "gtlcore:wireless_network_core"
-					type: "item"
-				}
-				{
-					id: "4C18965AD00E7A3F"
-					item: "gtlcore:wireless_network_bookmark"
 					type: "item"
 				}
 				{

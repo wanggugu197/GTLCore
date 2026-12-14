@@ -207,6 +207,12 @@
 				"{gtlcore.quest.gtl.quest.1b77b2c00b24906e.description.0006}"
 				""
 				"{gtlcore.quest.gtl.quest.1b77b2c00b24906e.description.0008}"
+				"{@pagebreak}"
+				"{gtlcore.quest.gtl.quest.1b77b2c00b24906e.description.0015}"
+				""
+				"{gtlcore.quest.gtl.quest.1b77b2c00b24906e.description.0009}"
+				""
+				"{gtlcore.quest.gtl.quest.1b77b2c00b24906e.description.0014}"
 			]
 			hide_dependent_lines: true
 			icon: "gtceu:steam_large_turbine"

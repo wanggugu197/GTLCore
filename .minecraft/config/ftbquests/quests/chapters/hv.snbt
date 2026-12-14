@@ -966,6 +966,30 @@
 			x: -2.0d
 			y: 6.0d
 		}
+		{
+			dependencies: [
+				"5E9EA7E22BE663AF"
+				"06F68B574AC84B7B"
+			]
+			hide_dependency_lines: true
+			icon_scale: 1.5d
+			id: "2246CC32454B4481"
+			optional: true
+			rewards: [{
+				id: "6A539F1AF0ED6D53"
+				item: "gtceu:gold_credit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			subtitle: "{gtlcore.quest.gtl.quest.2246cc32454b4481.subtitle}"
+			tasks: [{
+				id: "6AC126B4C4050564"
+				item: "gtceu:wireless_charging_station"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
 	]
 	subtitle: ["{gtlcore.quest.gtl.chapter.3ffa6f604319d492.subtitle.0000}"]
 	title: "{gtlcore.quest.gtl.chapter.3ffa6f604319d492.title}"

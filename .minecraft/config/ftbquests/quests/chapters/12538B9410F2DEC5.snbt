@@ -498,6 +498,7 @@
 				{
 					id: "0B69AA49652FBF95"
 					item: "gtceu:stellar_energy_rocket_fuel_bucket"
+					optional_task: true
 					type: "item"
 				}
 			]
